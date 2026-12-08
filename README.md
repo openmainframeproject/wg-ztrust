@@ -64,12 +64,10 @@ The address of the email discussion list is ...
 
 ## Meetings
 
-This WG presently meets on Mondays from 10AM til 11AM Eastern.
-The meeting is hosted by Google Meet.
+This WG presently meets every other week at 11AM Eastern, alternating
+Tuesdays and Wednesdays. The meeting is hosted by Linux Foundation Zoom.
 
-https://meet.google.com/aso-voon-sia
-
-Also see the [Open Mainframe Project public calendar](https://calendar.openmainframeproject.org).
+See the [Open Mainframe Project public calendar](https://calendar.openmainframeproject.org).
 
 ## Meeting notes
 
